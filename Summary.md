@@ -17,6 +17,7 @@ Git commands :
 # Warning !!
 
 현재 작업하고 있는 경로 잘 확인하기 !!!
+git log 해서 뭔가 개 길게 나오고 (END) 나올때는 q 눌러서 탈출하기
 
 
 
